@@ -1176,13 +1176,14 @@
     "deleted_at": "2026-11-24T22:48:06.587602+00:00"
   },
   "3JylVZG9BpXd57MltYMTUtGZToJ": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261001 Devils on the Doorstep",
     "filename": "261001 Devils on the Doorstep.mp3",
     "created": "2026-09-29T00:20:44.826Z",
     "media_type": "track",
     "drive_file_id": "18j7gHU1yI9Z53u6hMwGOm6ToVTd5hkdg",
-    "archived_at": "2026-11-24T22:27:15.456973+00:00"
+    "archived_at": "2026-11-24T22:27:15.456973+00:00",
+    "deleted_at": "2026-12-15T14:37:20.469625+00:00"
   },
   "3K5zPO9VQVUZFwPAuzVXYCMmwIj": {
     "status": "deleted",
@@ -2176,247 +2177,274 @@
     "deleted_at": "2026-12-05T21:31:38.571143+00:00"
   },
   "3LB0Nsd9JiDhiNNqoKLCYiulBoa": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261025_wild_freqs",
     "filename": "261025_wild_freqs.mp3",
     "created": "2026-10-25T07:09:48.106Z",
     "media_type": "track",
     "drive_file_id": "1QbeK75uY7DMmSAn2nS0ZkpnCTgF_Vgvu",
-    "archived_at": "2026-12-15T13:56:14.497901+00:00"
+    "archived_at": "2026-12-15T13:56:14.497901+00:00",
+    "deleted_at": "2026-12-15T14:37:19.904427+00:00"
   },
   "3LBIPhKGtAtlfnmDAzzuxl8KKeG": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Ich lass mich geh'n",
     "filename": "LowTideMay26.mp3",
     "created": "2026-10-25T09:37:38.905Z",
     "media_type": "track",
     "drive_file_id": "1w9kjD1yR5LCzU4FjW6bFNT_ODF2ETSPb",
-    "archived_at": "2026-12-15T13:56:32.216757+00:00"
+    "archived_at": "2026-12-15T13:56:32.216757+00:00",
+    "deleted_at": "2026-12-15T14:37:19.567365+00:00"
   },
   "3LBPEoWAYYIMSNOJh54tIdYahfP": {
-    "status": "archived",
+    "status": "deleted",
     "title": "noreen",
     "filename": "É irish grants and supports.mp3 full.mp3",
     "created": "2026-10-25T10:33:33.826Z",
     "media_type": "track",
     "drive_file_id": "11yIO36SatxrfIcAUsk6knZu9SRuSWzhE",
-    "archived_at": "2026-12-15T13:56:49.136124+00:00"
+    "archived_at": "2026-12-15T13:56:49.136124+00:00",
+    "deleted_at": "2026-12-15T14:37:19.218047+00:00"
   },
   "3LBQW5VdBWwIMMfcnJtzUmCN72x": {
-    "status": "archived",
+    "status": "deleted",
     "title": "irish grants and supportd",
     "filename": "1 irish grants and supports.mp3 full.mp3",
     "created": "2026-10-25T10:43:58.646Z",
     "media_type": "track",
     "drive_file_id": "1IymML8TYxBJOtYknjXWr1tNCNCvv7OYi",
-    "archived_at": "2026-12-15T13:57:07.696594+00:00"
+    "archived_at": "2026-12-15T13:57:07.696594+00:00",
+    "deleted_at": "2026-12-15T14:37:18.867643+00:00"
   },
   "3LBmGjGNiwPLMI76L72HKqjWnnm": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261027 [Collapsing the Wave Function]",
     "filename": "261027 [Collapsing the Wave Function].mp3",
     "created": "2026-10-25T13:43:12.041Z",
     "media_type": "track",
     "drive_file_id": "1EdsmUn9eay_GnLNMI7JPFazkS1CqAijm",
-    "archived_at": "2026-12-15T13:57:40.167908+00:00"
+    "archived_at": "2026-12-15T13:57:40.167908+00:00",
+    "deleted_at": "2026-12-15T14:37:18.534120+00:00"
   },
   "3LCgNClUbtwobwBPOlO298xSWya": {
-    "status": "archived",
+    "status": "deleted",
     "title": "MutualAffinities19_Halloween",
     "filename": "MutualAffinities19_Halloween.mp3",
     "created": "2026-10-25T21:24:58.302Z",
     "media_type": "track",
     "drive_file_id": "1CmbBjH8kgiHclL4FZtOXjyY8kNm11KV8",
-    "archived_at": "2026-12-15T13:58:09.067076+00:00"
+    "archived_at": "2026-12-15T13:58:09.067076+00:00",
+    "deleted_at": "2026-12-15T14:37:18.177384+00:00"
   },
   "3LEsGCBbswjYavgpkLdjOsQASD7": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Night Drive 11/11/2026",
     "filename": "Night Drive 11:11:2026.mp3",
     "created": "2026-10-26T16:01:21.925Z",
     "media_type": "track",
     "drive_file_id": "1augAayjMJUm9_jBzdKqFn_m63y4n81pY",
-    "archived_at": "2026-12-15T13:58:26.752595+00:00"
+    "archived_at": "2026-12-15T13:58:26.752595+00:00",
+    "deleted_at": "2026-12-15T14:37:17.813311+00:00"
   },
   "3LEzLrYv0GEDG743869RzNnVSmD": {
-    "status": "archived",
+    "status": "deleted",
     "title": "28092026[4TheHeadz]",
     "filename": "4thtk10.mp3",
     "created": "2026-10-26T16:59:54.907Z",
     "media_type": "track",
     "drive_file_id": "15rLktsp_ifs0F16qqEtExKMyMDI0Wn8H",
-    "archived_at": "2026-12-15T13:58:42.482868+00:00"
+    "archived_at": "2026-12-15T13:58:42.482868+00:00",
+    "deleted_at": "2026-12-15T14:37:17.480960+00:00"
   },
   "3LFTIPWMz7Dpcj31730fhYZ8iz9": {
-    "status": "archived",
+    "status": "deleted",
     "title": "DAD19 - 26:10:2026, 20.59",
     "filename": "DAD19 - 26:10:2026, 20.59.mp3",
     "created": "2026-10-26T21:06:02.130Z",
     "media_type": "track",
     "drive_file_id": "14c1_YJRmzEK9TeRJu_NSy8Er9KzWKl3y",
-    "archived_at": "2026-12-15T13:58:55.268350+00:00"
+    "archived_at": "2026-12-15T13:58:55.268350+00:00",
+    "deleted_at": "2026-12-15T14:37:17.139690+00:00"
   },
   "3LFbUVNfDT5gmJRT5qUoZoeM0b1": {
-    "status": "archived",
+    "status": "deleted",
     "title": "20261028 Night Music Ep. 14",
     "filename": "20261028 Night Music Ep. 14.mp3",
     "created": "2026-10-26T22:18:35.145Z",
     "media_type": "track",
     "drive_file_id": "1O2mlbA5GPqjgSYQPa8XPCvryr4p4DRXY",
-    "archived_at": "2026-12-15T13:59:19.007356+00:00"
+    "archived_at": "2026-12-15T13:59:19.007356+00:00",
+    "deleted_at": "2026-12-15T14:37:16.803382+00:00"
   },
   "3LG3ZOExPibYCuXNqkzqdbmzmyO": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261027-within-time",
     "filename": "261027-within-time.mp3",
     "created": "2026-10-27T02:04:22.277Z",
     "media_type": "track",
     "drive_file_id": "1eeKyo1DBivFVK62vfPdpJogN3G2ud9Cq",
-    "archived_at": "2026-12-15T13:59:34.454507+00:00"
+    "archived_at": "2026-12-15T13:59:34.454507+00:00",
+    "deleted_at": "2026-12-15T14:37:16.445346+00:00"
   },
   "3LGDtEtH27SB5OfgmD5NGhaPK9W": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261029 Devils on the Doorstep w Curt",
     "filename": "261029 Devils on the Doorstep w Curt.mp3",
     "created": "2026-10-27T03:29:04.586Z",
     "media_type": "track",
     "drive_file_id": "1dsYJd6zYwGGmWeU9D04TJDw9XDl58UOx",
-    "archived_at": "2026-12-15T13:59:48.713233+00:00"
+    "archived_at": "2026-12-15T13:59:48.713233+00:00",
+    "deleted_at": "2026-12-15T14:37:16.055559+00:00"
   },
   "3LHPJ3D0oWyeMun5TJYPmMTkDMA": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Night Drive 09/12/2026",
     "filename": "Night Drive 12:09:2026.mp3",
     "created": "2026-10-27T13:32:42.173Z",
     "media_type": "track",
     "drive_file_id": "1bxbbvD0ZbQ9MON4U6nCMnC9ML50PdGaz",
-    "archived_at": "2026-12-15T14:00:08.716951+00:00"
+    "archived_at": "2026-12-15T14:00:08.716951+00:00",
+    "deleted_at": "2026-12-15T14:37:15.700356+00:00"
   },
   "3LIqwUeBn9jdyDoiNeRL5pLWWkq": {
-    "status": "archived",
+    "status": "deleted",
     "title": "The Doggy Bag",
     "filename": "x.1.mp3",
     "created": "2026-10-28T01:49:47.113Z",
     "media_type": "track",
     "drive_file_id": "1s5q3R35XrmOn0HoOMYTP09WKFs6OUB0Y",
-    "archived_at": "2026-12-15T14:00:19.864892+00:00"
+    "archived_at": "2026-12-15T14:00:19.864892+00:00",
+    "deleted_at": "2026-12-15T14:37:15.353229+00:00"
   },
   "3LJhyF6agKM1aaUyXNFkd8VqP4i": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261028 Clara's Pathetic Fallacy",
     "filename": "261028 Clara's Pathetic Fallacy.mp3",
     "created": "2026-10-28T09:06:05.051Z",
     "media_type": "track",
     "drive_file_id": "1WvlaVu99yW3_7jFi3onQrWoeFUGz6V64",
-    "archived_at": "2026-12-15T14:00:36.989290+00:00"
+    "archived_at": "2026-12-15T14:00:36.989290+00:00",
+    "deleted_at": "2026-12-15T14:37:14.887370+00:00"
   },
   "3LKuLpSDeJL0A8qn2TibEAG4JZm": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261102 Five and Over",
     "filename": "261102 Five and Over.mp3",
     "created": "2026-10-28T19:17:41.883Z",
     "media_type": "track",
     "drive_file_id": "1WrcZ8AZbP15HnQpytlYv3d6hdRcDVE3g",
-    "archived_at": "2026-12-15T14:01:07.309420+00:00"
+    "archived_at": "2026-12-15T14:01:07.309420+00:00",
+    "deleted_at": "2026-12-15T14:37:14.534026+00:00"
   },
   "3LL8isZ9LY2CAjuw8nkWJUw6gqt": {
-    "status": "archived",
+    "status": "deleted",
     "title": "DTC 4 - 28:10:2026, 19.59",
     "filename": "DTC 4 - 28:10:2026, 19.59.mp3",
     "created": "2026-10-28T21:15:45.430Z",
     "media_type": "track",
     "drive_file_id": "1mSwN1NsDkr_nwloQzrYJ7KqtfgZhCsSP",
-    "archived_at": "2026-12-15T14:01:19.293937+00:00"
+    "archived_at": "2026-12-15T14:01:19.293937+00:00",
+    "deleted_at": "2026-12-15T14:37:14.201895+00:00"
   },
   "3LLHTkRHlHEXn8S9y6maVEE7Q2W": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Wotton Eist",
     "filename": "Wotton Eist.mp3",
     "created": "2026-10-28T22:28:04.815Z",
     "media_type": "track",
     "drive_file_id": "1fpiBEoOAb4P4s787wggLxxO0jn7yoIYe",
-    "archived_at": "2026-12-15T14:01:29.286993+00:00"
+    "archived_at": "2026-12-15T14:01:29.286993+00:00",
+    "deleted_at": "2026-12-15T14:37:13.853696+00:00"
   },
   "3LLgnJSPSGyXDxFoY2UoOAA6snj": {
-    "status": "archived",
+    "status": "deleted",
     "title": "250312_drift_ritual_eamon_ivri_and_baliboc",
     "filename": "250312_drift_ritual_eamon_ivri_and_baliboc.mp3",
     "created": "2026-10-29T01:55:58.469Z",
     "media_type": "track",
     "drive_file_id": "1Bonb-HROYPnPtCDZDHWP3QcpBK-2NXky",
-    "archived_at": "2026-12-15T14:01:43.794851+00:00"
+    "archived_at": "2026-12-15T14:01:43.794851+00:00",
+    "deleted_at": "2026-12-15T14:37:13.508398+00:00"
   },
   "3LMKRUatltSaIrElEhefC4CT5M4": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Chuggernaut Hour October 2026b",
     "filename": "ChuggerNautOct2026b.mp3",
     "created": "2026-10-29T07:21:57.230Z",
     "media_type": "track",
     "drive_file_id": "1PBJCrjH8s5HYgLZOb33coQUdkmVXoxh0",
-    "archived_at": "2026-12-15T14:01:58.791631+00:00"
+    "archived_at": "2026-12-15T14:01:58.791631+00:00",
+    "deleted_at": "2026-12-15T14:37:13.155275+00:00"
   },
   "3LN1VQHdsN8mszWfE0LQzRPb0zS": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261103-Rudaí Radio with MITCH PRESENTS",
     "filename": "261103-Rudaí Radio with MITCH PRESENTS.mp3",
     "created": "2026-10-29T13:16:30.363Z",
     "media_type": "track",
     "drive_file_id": "1PTHI873Chk21Wcjv1QmVHUlXPr9JfbWf",
-    "archived_at": "2026-12-15T14:02:12.718679+00:00"
+    "archived_at": "2026-12-15T14:02:12.718679+00:00",
+    "deleted_at": "2026-12-15T14:37:12.788241+00:00"
   },
   "3LPS2vTIYijwEvcFj2MsC5tdM7H": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Arcology 4 - 4pm 31.10.26",
     "filename": "Arcology 4 - 4pm 31.10.26.mp3",
     "created": "2026-10-30T09:53:55.410Z",
     "media_type": "track",
     "drive_file_id": "1U9dHvbuDQ_WiGTq5DAdBBvNYiQLpli46",
-    "archived_at": "2026-12-15T14:02:27.736820+00:00"
+    "archived_at": "2026-12-15T14:02:27.736820+00:00",
+    "deleted_at": "2026-12-15T14:37:12.327632+00:00"
   },
   "3LQN1WhLkW14Sa7RnFcPafUACfF": {
-    "status": "archived",
+    "status": "deleted",
     "title": "eist 13 mix hayfever season",
     "filename": "eist 13 mix hayfever season.mp3",
     "created": "2026-10-30T17:42:28.656Z",
     "media_type": "track",
     "drive_file_id": "1I5TvW-UmEAo-IsGNiI_viKFBaqZuU7Bx",
-    "archived_at": "2026-12-15T14:02:42.760854+00:00"
+    "archived_at": "2026-12-15T14:02:42.760854+00:00",
+    "deleted_at": "2026-12-15T14:37:11.953120+00:00"
   },
   "3LQNf807Yepc8xKD7I8oTZe0NJz": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261031-FUNKSMACK",
     "filename": "261031-FUNKSMACK.mp3",
     "created": "2026-10-30T17:47:41.556Z",
     "media_type": "track",
     "drive_file_id": "1bqmmHgjLCwVhzqt4fXcMyg1kjEPvQ9bO",
-    "archived_at": "2026-12-15T14:03:05.662512+00:00"
+    "archived_at": "2026-12-15T14:03:05.662512+00:00",
+    "deleted_at": "2026-12-15T14:37:11.509620+00:00"
   },
   "3LS8wzWVyceXAudNFAonviP3kdE": {
-    "status": "archived",
+    "status": "deleted",
     "title": "[simon_mckenry]-[plains]-2026.10.31",
     "filename": "[simon_mckenry]-[plains]-2026.10.31.mp3",
     "created": "2026-10-31T08:46:26.492Z",
     "media_type": "track",
     "drive_file_id": "19R-QFo6ikSgYC7HtECHzLdrv_tw-ZCaY",
-    "archived_at": "2026-12-15T14:03:19.972272+00:00"
+    "archived_at": "2026-12-15T14:03:19.972272+00:00",
+    "deleted_at": "2026-12-15T14:37:11.139878+00:00"
   },
   "3LVOuult5hUc1ZwHf1W7eLx2Mpb": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261104CallinforaCuppa",
     "filename": "261104CallinforaCuppa.mp3",
     "created": "2026-11-01T12:27:02.040Z",
     "media_type": "track",
     "drive_file_id": "1uoFEDtA4UTnO6vMwkIWPcW30ES6b5Sj8",
-    "archived_at": "2026-12-15T14:03:28.864609+00:00"
+    "archived_at": "2026-12-15T14:03:28.864609+00:00",
+    "deleted_at": "2026-12-15T14:37:10.720925+00:00"
   },
   "3LVe5YoPo8RvNqZLllJ0bzPzjV9": {
-    "status": "archived",
+    "status": "deleted",
     "title": "memory murmurs 11 - 01.11.2026",
     "filename": "memory murmurs 11 3pm - 01.11.2026.mp3",
     "created": "2026-11-01T14:33:13.480Z",
     "media_type": "track",
     "drive_file_id": "1bUsk2IAZffJJv5BcOAYK3dGRzO7ebeu1",
-    "archived_at": "2026-12-15T14:03:44.113827+00:00"
+    "archived_at": "2026-12-15T14:03:44.113827+00:00",
+    "deleted_at": "2026-12-15T14:37:10.313940+00:00"
   },
   "3LVlQFIBL7wyvNqByrJP25YiRLU": {
     "status": "archived",
@@ -2428,58 +2456,64 @@
     "archived_at": "2026-12-15T14:04:01.714168+00:00"
   },
   "3LWUE5x19512z3UHZEPZxH7mAFU": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Phil Hope Under A Plastic Cloud 02/11/2026",
     "filename": "show35 - 2nd nov.mp3",
     "created": "2026-11-01T21:45:01.189Z",
     "media_type": "track",
     "drive_file_id": "1kBw8d1YmK__8pkbWF_M6xaqqLxXQhXaG",
-    "archived_at": "2026-12-15T14:04:27.326762+00:00"
+    "archived_at": "2026-12-15T14:04:27.326762+00:00",
+    "deleted_at": "2026-12-15T14:37:09.977456+00:00"
   },
   "3LWiHxq1YcNKnz5dhjspWdkZhcR": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Hi Fi Hide and Seek 05112026",
     "filename": "Hi Fi Hide and Seek 05112026.mp3",
     "created": "2026-11-01T23:37:47.377Z",
     "media_type": "track",
     "drive_file_id": "1fqOpqEI4ZJOIg4xZS9hbrDdUGAH9MZfE",
-    "archived_at": "2026-12-15T14:04:51.554737+00:00"
+    "archived_at": "2026-12-15T14:04:51.554737+00:00",
+    "deleted_at": "2026-12-15T14:37:09.469439+00:00"
   },
   "3LXPu4o3GhQbVmDRoN3k1YwQnv1": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Paul Dylan - In the Interim w / (02/11/2026)",
     "filename": "021126.mp3",
     "created": "2026-11-02T05:34:49.781Z",
     "media_type": "track",
     "drive_file_id": "1-iy67YrafWEGmlUpkFsD_hgKX3mhqgl5",
-    "archived_at": "2026-12-15T14:05:07.103775+00:00"
+    "archived_at": "2026-12-15T14:05:07.103775+00:00",
+    "deleted_at": "2026-12-15T14:37:09.098296+00:00"
   },
   "3LY6J07kkbMg7WcLh9EEFk5U11c": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Without Wires - Roslyn Steer Guest Mix (10/11/26)",
     "filename": "Without Wires - Roslyn Steer.mp3",
     "created": "2026-11-02T11:23:10.446Z",
     "media_type": "track",
     "drive_file_id": "1fKHQtiUJMxKgPIYWZkbmMQ12R0f2exIk",
-    "archived_at": "2026-12-15T14:05:21.004064+00:00"
+    "archived_at": "2026-12-15T14:05:21.004064+00:00",
+    "deleted_at": "2026-12-15T14:37:08.685523+00:00"
   },
   "3LYnaomqrgAEgdG9SEMOGh8B5LZ": {
-    "status": "archived",
+    "status": "deleted",
     "title": "drithlíní_2",
     "filename": "drithlíní_2.mp3",
     "created": "2026-11-02T17:19:52.342Z",
     "media_type": "track",
     "drive_file_id": "1o9kPaZvK1G1QfdryuzUCVzN4GNuV0Vte",
-    "archived_at": "2026-12-15T14:05:47.058200+00:00"
+    "archived_at": "2026-12-15T14:05:47.058200+00:00",
+    "deleted_at": "2026-12-15T14:37:08.316759+00:00"
   },
   "3LZ39a3k1dEQbbTOPFV235hZaIx": {
-    "status": "archived",
+    "status": "deleted",
     "title": "Damhsa (02/11/2026)",
     "filename": "Damhsa (02:11:2026).mp3",
     "created": "2026-11-02T19:27:58.598Z",
     "media_type": "track",
     "drive_file_id": "1qWuKkDpG3YumB_3ehZrWnNeevqMNBby9",
-    "archived_at": "2026-12-15T14:06:02.405003+00:00"
+    "archived_at": "2026-12-15T14:06:02.405003+00:00",
+    "deleted_at": "2026-12-15T14:37:07.915226+00:00"
   },
   "3LZT1i6JZ0wFXoUFSOjlso3jbDu": {
     "status": "archived",
@@ -2500,12 +2534,13 @@
     "archived_at": "2026-12-15T14:06:41.930577+00:00"
   },
   "3Lahf14TKxWZB9taIWkl8cRgS0R": {
-    "status": "archived",
+    "status": "deleted",
     "title": "261106_1125_COUNTS_OF_8",
     "filename": "261106_1125_COUNTS_OF_8.mp3",
     "created": "2026-11-03T09:30:55.665Z",
     "media_type": "track",
     "drive_file_id": "1X9O_RMpjcYNAaL_4-M-xVXoLrR3MWHL8",
-    "archived_at": "2026-12-15T14:07:07.597830+00:00"
+    "archived_at": "2026-12-15T14:07:07.597830+00:00",
+    "deleted_at": "2026-12-15T14:37:07.337650+00:00"
   }
 }
