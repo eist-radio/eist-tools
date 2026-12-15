@@ -1,7 +1,7 @@
 {
-  "over_threshold": false,
-  "percent": 87.7,
-  "used_gb": 43.85,
+  "over_threshold": true,
+  "percent": 90.6,
+  "used_gb": 45.31,
   "cap_gb": 50.0,
-  "checked_at": "2026-12-13T21:30:45.583412+00:00"
+  "checked_at": "2026-12-15T13:54:31.305748+00:00"
 }
